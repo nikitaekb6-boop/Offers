@@ -10,10 +10,10 @@ from aiogram.types import (
 )
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9142556442:AAEXVOCfH-bzk9q8A40s9OInNJt4agUygYQ").strip()
 if not BOT_TOKEN: raise RuntimeError("BOT_TOKEN не задан")
 
-ADMIN_IDS = {int(v.strip()) for v in os.getenv("ADMIN_IDS", "").split(",") if v.strip().isdigit()}
+ADMIN_IDS = {int(v.strip()) for v in os.getenv("ADMIN_IDS", "9155739303").split(",") if v.strip().isdigit()}
 DB_PATH = "offers.sqlite3"
 LIFETIME = 6
 
